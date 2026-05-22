@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#c96442"           # Terracotta Clay accent
+backgroundColor = "#faf9f5"        # Elevated Ivory for table cells and charts base
+secondaryBackgroundColor = "#e8e6dc" # Warm Sand for table headers and zebra stripes
+textColor = "#141413"              # Near-Black text
+font = "serif"                     # Editorial Serif styling
+
+[server]
+headless = true
+port = 8501

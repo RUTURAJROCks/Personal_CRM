@@ -1,0 +1,36 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Operating System Metadata
+.DS_Store
+Thumbs.db
+
+# Project-Specific Exclusions (Private Data & Credentials)
+.streamlit/secrets.toml
+private_crm/credentials.json
+private_crm/crm.db
+
+# Exclude Heavy Textbooks and PDFs (Prevents GitHub limit blocks)
+*.pdf
+
+# Exclude Unrelated Study Guides & Study Notes
+ey_data_scientist_preparation.md
+30_day_career_roadmap.md
+cover_letter_guide.md
+python_learning_path.md
+statistics_revision_ml_ai.md
+
+# Exclude Scratch/Testing Files and Other Subprojects
+*.txt
+lesson1_sandbox.py
+Project_challenge/
+open-design/
+sync_highlights.py
